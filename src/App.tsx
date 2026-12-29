@@ -1,6 +1,7 @@
 import { AUDIO_PLAYLIST, VIDEO_POSTERS } from './data/media';
 import { HorizontalGallery } from './components/HorizontalGallery';
 import { MuteButton } from './components/MuteButton';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { useBackgroundAudio } from './hooks/useBackgroundAudio';
 
 export function App() {
@@ -14,6 +15,7 @@ export function App() {
       data-audio-muted={String(isMuted)}
     >
       <HorizontalGallery posters={VIDEO_POSTERS} />
+      <PWAInstallButton />
       <MuteButton isMuted={isMuted} onToggle={toggleMute} />
 
       <div className="sr-only" aria-hidden="true">

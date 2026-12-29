@@ -1,6 +1,6 @@
 {
-  "name": "n4t.ai",
-  "description": "Continuous horizontal motion gallery of n4t.ai cosmic poster loops with gapless ambient soundtrack.",
+  "name": "Palettes — Curated by n4t.si",
+  "description": "Palettes — Curated by n4t.si. Continuous horizontal motion gallery of cosmic color palettes with a gapless ambient soundtrack.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
