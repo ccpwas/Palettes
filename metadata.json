@@ -1,0 +1,6 @@
+{
+  "name": "n4t.ai",
+  "description": "Continuous horizontal motion gallery of n4t.ai cosmic poster loops with gapless ambient soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

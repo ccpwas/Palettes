@@ -1,0 +1,37 @@
+export interface VideoPoster {
+  readonly id: string;
+  readonly index: number;
+  readonly numeral: string;
+  readonly title: string;
+  readonly src: string;
+}
+
+export interface AudioTrack {
+  readonly id: string;
+  readonly title: string;
+  readonly src: string;
+}
+
+export const VIDEO_POSTERS: readonly VideoPoster[] = [
+  { id: '01-earthrise', index: 1, numeral: 'no. i', title: 'Earth Rise', src: '/videos/01_earthrise.mp4' },
+  { id: '02-ember-cradle', index: 2, numeral: 'no. ii', title: 'Ember Cradle', src: '/videos/02_ember_cradle.mp4' },
+  { id: '03-pluto', index: 3, numeral: 'no. iii', title: 'Pluto Drift', src: '/videos/03_pluto.mp4' },
+  { id: '04-jupiter', index: 4, numeral: 'no. iv', title: 'Great Storm', src: '/videos/04_jupiter.mp4' },
+  { id: '05-neptune', index: 5, numeral: 'no. v', title: 'Neptune Rim', src: '/videos/05_neptune.mp4' },
+  { id: '06-moon', index: 6, numeral: 'no. vi', title: 'Moon', src: '/videos/06_moon.mp4' },
+  { id: '07-solaris-veil', index: 7, numeral: 'no. vii', title: 'Solaris Veil', src: '/videos/07_solaris_veil.mp4' },
+  { id: '08-aether-drift', index: 8, numeral: 'no. viii', title: 'Aether Drift', src: '/videos/08_aether_drift.mp4' },
+  { id: '09-cinder-halo', index: 9, numeral: 'no. ix', title: 'Cinder Halo', src: '/videos/09_cinder_halo.mp4' },
+  { id: '10-verdant-mist', index: 10, numeral: 'no. x', title: 'Verdant Mist', src: '/videos/10_verdant_mist.mp4' },
+  { id: '11-pearl-eclipse', index: 11, numeral: 'no. xi', title: 'Pearl Eclipse', src: '/videos/11_pearl_eclipse.mp4' },
+  { id: '12-carina-veil', index: 12, numeral: 'no. xii', title: 'Carina Veil', src: '/videos/12_carina_veil.mp4' },
+] as const;
+
+export const AUDIO_PLAYLIST: readonly AudioTrack[] = [
+  { id: 'rose-part-i', title: 'Rose, Part I', src: '/audio/01_rose_part_i.m4a' },
+  { id: 'eternal-bliss', title: 'Eternal Bliss', src: '/audio/02_eternal_bliss.m4a' },
+  { id: 'fontaine', title: 'Fontaine', src: '/audio/03_fontaine.m4a' },
+  { id: 'rose-part-ii', title: 'Rose, Part II', src: '/audio/04_rose_part_ii.m4a' },
+  { id: 'letter-for-someone', title: 'Letter for Someone', src: '/audio/05_letter_for_someone.m4a' },
+  { id: 'longings', title: 'Longings', src: '/audio/06_longings.m4a' },
+] as const;
