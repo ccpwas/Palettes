@@ -5,7 +5,34 @@ export interface AudioEngineState {
   readonly autoplayBlocked: boolean;
 }
 
+export interface KeyValueStorage {
+  getItem(key: string): string | null;
+  setItem(key: string, value: string): void;
+}
+
+export const AUDIO_MUTE_STORAGE_KEY = 'palettes:audio-muted';
 export const GAPLESS_HANDOFF_LEAD_SEC = 0.09;
+
+export function readSavedMutePreference(storage: KeyValueStorage | null | undefined): boolean {
+  if (!storage) return false;
+  try {
+    return storage.getItem(AUDIO_MUTE_STORAGE_KEY) === 'true';
+  } catch {
+    return false;
+  }
+}
+
+export function writeSavedMutePreference(
+  storage: KeyValueStorage | null | undefined,
+  isMuted: boolean
+): void {
+  if (!storage) return;
+  try {
+    storage.setItem(AUDIO_MUTE_STORAGE_KEY, isMuted ? 'true' : 'false');
+  } catch {
+    // Ignore storage quota or private-browsing errors.
+  }
+}
 
 export function getNextTrackIndex(currentIndex: number, trackCount: number): number {
   if (trackCount <= 0) return 0;
@@ -24,8 +51,8 @@ export function shouldTriggerGaplessHandoff(
   return remaining <= leadSeconds;
 }
 
-export function isEffectivelyMuted(state: Pick<AudioEngineState, 'userMuted' | 'autoplayBlocked'>): boolean {
-  return state.userMuted || state.autoplayBlocked;
+export function isEffectivelyMuted(state: Pick<AudioEngineState, 'userMuted'>): boolean {
+  return state.userMuted;
 }
 
 /**
@@ -33,25 +60,18 @@ export function isEffectivelyMuted(state: Pick<AudioEngineState, 'userMuted' | '
  * Crucially, toggling mute NEVER stops, pauses, or resets trackIndex.
  */
 export function toggleMuteState(state: AudioEngineState): AudioEngineState {
-  if (state.autoplayBlocked) {
-    return {
-      ...state,
-      autoplayBlocked: false,
-      userMuted: false,
-      isPlaying: true,
-    };
-  }
-
+  const nextMuted = !state.userMuted;
   return {
     ...state,
-    userMuted: !state.userMuted,
+    userMuted: nextMuted,
+    autoplayBlocked: nextMuted ? state.autoplayBlocked : false,
     isPlaying: true,
   };
 }
 
 /**
- * Pure transition when a passive user gesture unlocks autoplay.
- * If the user explicitly muted before unlocking, keep userMuted respected.
+ * Pure transition when a passive user gesture unlocks browser autoplay.
+ * Strictly preserves explicit user mute choice (e.g. office mute saved in localStorage).
  */
 export function unlockAutoplayState(state: AudioEngineState): AudioEngineState {
   if (!state.autoplayBlocked) return state;

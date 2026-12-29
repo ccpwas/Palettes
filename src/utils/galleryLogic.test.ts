@@ -2,14 +2,28 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { AUDIO_PLAYLIST, VIDEO_POSTERS } from '../data/media';
 import {
+  AUDIO_MUTE_STORAGE_KEY,
   clampScrollTarget,
   computeHorizontalWheelDelta,
   getNextTrackIndex,
   isEffectivelyMuted,
+  readSavedMutePreference,
   shouldTriggerGaplessHandoff,
   toggleMuteState,
   unlockAutoplayState,
+  writeSavedMutePreference,
+  type KeyValueStorage,
 } from './galleryLogic';
+
+function createMemoryStorage(): KeyValueStorage {
+  const store = new Map<string, string>();
+  return {
+    getItem: (key) => store.get(key) ?? null,
+    setItem: (key, value) => {
+      store.set(key, value);
+    },
+  };
+}
 
 test('media manifest defines all 12 compressed videos in exact order', () => {
   assert.equal(VIDEO_POSTERS.length, 12);
@@ -38,6 +52,19 @@ test('audio playlist matches exact requested 6-track order', () => {
     assert.ok(track.src.startsWith('/audio/'));
     assert.ok(track.src.endsWith('.m4a'));
   });
+});
+
+test('saved mute preference defaults to unmuted and persists across visits', () => {
+  const storage = createMemoryStorage();
+  assert.equal(readSavedMutePreference(storage), false);
+
+  writeSavedMutePreference(storage, true);
+  assert.equal(storage.getItem(AUDIO_MUTE_STORAGE_KEY), 'true');
+  assert.equal(readSavedMutePreference(storage), true);
+
+  writeSavedMutePreference(storage, false);
+  assert.equal(storage.getItem(AUDIO_MUTE_STORAGE_KEY), 'false');
+  assert.equal(readSavedMutePreference(storage), false);
 });
 
 test('getNextTrackIndex loops seamlessly from track 6 back to track 1', () => {
@@ -77,23 +104,22 @@ test('toggleMuteState only mutes or unmutes without stopping playback or resetti
   assert.equal(isEffectivelyMuted(unmuted), false);
 });
 
-test('toggleMuteState unlocks audio when initial autoplay was blocked', () => {
-  const blocked = {
+test('default unmuted state reflects unmuted preference even if browser defers autoplay until gesture', () => {
+  const deferred = {
     trackIndex: 0,
     isPlaying: true,
     userMuted: false,
     autoplayBlocked: true,
   };
-  assert.equal(isEffectivelyMuted(blocked), true);
+  assert.equal(isEffectivelyMuted(deferred), false);
 
-  const unlocked = toggleMuteState(blocked);
-  assert.equal(unlocked.autoplayBlocked, false);
-  assert.equal(unlocked.userMuted, false);
-  assert.equal(unlocked.isPlaying, true);
-  assert.equal(isEffectivelyMuted(unlocked), false);
+  // Clicking mute while deferred explicitly saves muted preference (office safe)
+  const muted = toggleMuteState(deferred);
+  assert.equal(muted.userMuted, true);
+  assert.equal(isEffectivelyMuted(muted), true);
 });
 
-test('unlockAutoplayState preserves explicit user mute choice', () => {
+test('unlockAutoplayState preserves explicit saved mute preference', () => {
   const blockedButMuted = {
     trackIndex: 2,
     isPlaying: true,

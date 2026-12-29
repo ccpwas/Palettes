@@ -4,9 +4,11 @@ import {
   GAPLESS_HANDOFF_LEAD_SEC,
   getNextTrackIndex,
   isEffectivelyMuted,
+  readSavedMutePreference,
   shouldTriggerGaplessHandoff,
   toggleMuteState,
   unlockAutoplayState,
+  writeSavedMutePreference,
   type AudioEngineState,
 } from '../utils/galleryLogic';
 
@@ -19,16 +21,25 @@ interface BackgroundAudioResult {
   readonly deckBRef: React.RefObject<HTMLAudioElement | null>;
 }
 
+function getBrowserStorage(): Storage | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    return window.localStorage;
+  } catch {
+    return null;
+  }
+}
+
 export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundAudioResult {
   const deckARef = useRef<HTMLAudioElement | null>(null);
   const deckBRef = useRef<HTMLAudioElement | null>(null);
 
-  const [engineState, setEngineState] = useState<AudioEngineState>({
+  const [engineState, setEngineState] = useState<AudioEngineState>(() => ({
     trackIndex: 0,
     isPlaying: true,
-    userMuted: false,
+    userMuted: readSavedMutePreference(getBrowserStorage()),
     autoplayBlocked: false,
-  });
+  }));
 
   const stateRef = useRef<AudioEngineState>(engineState);
   stateRef.current = engineState;
@@ -109,7 +120,6 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
     setEngineState(nextState);
 
     void incomingDeck.play().catch(() => {
-      // If unmuted play was still blocked before interaction, keep playing muted seamlessly.
       incomingDeck.muted = true;
       void incomingDeck.play().catch(() => {});
     });
@@ -118,7 +128,7 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
       window.clearTimeout(standbyPreloadTimerRef.current);
     }
 
-    // Allow the final ~120ms tail of outgoingDeck to finish naturally, then preload the track after next.
+    // Allow the final tail of outgoingDeck to finish naturally, then preload the track after next.
     standbyPreloadTimerRef.current = window.setTimeout(() => {
       if (activeDeckSlotRef.current !== currentSlot) {
         outgoingDeck.pause();
@@ -133,13 +143,14 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
     const nextState = toggleMuteState(stateRef.current);
     stateRef.current = nextState;
     setEngineState(nextState);
+    writeSavedMutePreference(getBrowserStorage(), nextState.userMuted);
     syncDeckMuteFlags(nextState);
 
     // Strictly never pause, stop, or reset currentTime.
-    // Only ensure the active deck is running if browser autoplay had prevented startup.
+    // Only start the active deck if browser autoplay had prevented startup while paused.
     const [deckA, deckB] = getDecks();
     const activeDeck = activeDeckSlotRef.current === 0 ? deckA : deckB;
-    if (activeDeck && activeDeck.paused) {
+    if (activeDeck && activeDeck.paused && !nextState.userMuted) {
       void activeDeck.play().catch(() => {
         const stillBlocked: AudioEngineState = {
           ...stateRef.current,
@@ -166,9 +177,16 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
     deckA.volume = 1;
     deckB.volume = 1;
 
-    const startPlayback = async () => {
-      deckA.muted = false;
-      deckB.muted = false;
+    const initialMuted = stateRef.current.userMuted;
+    deckA.muted = initialMuted;
+    deckB.muted = initialMuted;
+
+    const attemptAutoplay = async () => {
+      if (disposed) return;
+      const muted = stateRef.current.userMuted;
+      deckA.muted = muted;
+      deckB.muted = muted;
+
       try {
         await deckA.play();
         if (disposed) return;
@@ -181,9 +199,6 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
         setEngineState(nextState);
       } catch {
         if (disposed) return;
-        // Browser blocked unmuted autoplay; keep muted state honest until first user activation.
-        deckA.muted = true;
-        deckB.muted = true;
         const blockedState: AudioEngineState = {
           ...stateRef.current,
           autoplayBlocked: true,
@@ -194,20 +209,31 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
       }
     };
 
-    void startPlayback();
+    void attemptAutoplay();
 
+    // Retry autoplay once media buffers if browser wasn't ready on initial call.
+    const handleCanPlayA = () => {
+      if (disposed || activeDeckSlotRef.current !== 0) return;
+      if (!stateRef.current.userMuted && deckA.paused) {
+        void attemptAutoplay();
+      }
+    };
+
+    // If browser blocked unmuted autoplay on initial load, unlock automatically on the first
+    // user gesture anywhere—unless the user has saved/selected muted mode.
     const handlePassiveUnlock = (event: Event) => {
-      if (!stateRef.current.autoplayBlocked) return;
+      if (stateRef.current.userMuted) return;
+      const currentActive = activeDeckSlotRef.current === 0 ? deckA : deckB;
+      if (!stateRef.current.autoplayBlocked && !currentActive.paused) return;
+
       const target = event.target;
       if (target instanceof Element && target.closest('[data-mute-control="true"]')) {
         return;
       }
 
-      const currentActive = activeDeckSlotRef.current === 0 ? deckA : deckB;
       const nextState = unlockAutoplayState(stateRef.current);
-      const nextMuted = isEffectivelyMuted(nextState);
-      deckA.muted = nextMuted;
-      deckB.muted = nextMuted;
+      deckA.muted = false;
+      deckB.muted = false;
 
       if (currentActive.paused) {
         void currentActive
@@ -219,9 +245,7 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
             syncDeckMuteFlags(nextState);
           })
           .catch(() => {
-            // Event did not carry user activation; remain waiting for next gesture.
-            deckA.muted = true;
-            deckB.muted = true;
+            // Event did not carry browser user activation; keep waiting for next gesture.
           });
       } else {
         stateRef.current = nextState;
@@ -257,6 +281,7 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
     const onErrorA = handleDeckError(0);
     const onErrorB = handleDeckError(1);
 
+    deckA.addEventListener('canplay', handleCanPlayA);
     deckA.addEventListener('ended', onEndedA);
     deckB.addEventListener('ended', onEndedB);
     deckA.addEventListener('error', onErrorA);
@@ -264,8 +289,10 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
 
     window.addEventListener('pointerdown', handlePassiveUnlock, { passive: true });
     window.addEventListener('pointerup', handlePassiveUnlock, { passive: true });
+    window.addEventListener('touchstart', handlePassiveUnlock, { passive: true });
     window.addEventListener('touchend', handlePassiveUnlock, { passive: true });
     window.addEventListener('click', handlePassiveUnlock, { passive: true });
+    window.addEventListener('wheel', handlePassiveUnlock, { passive: true });
     window.addEventListener('keydown', handleKeyDown);
 
     // High-resolution boundary monitor to trigger preloaded handoff with zero pause.
@@ -289,14 +316,17 @@ export function useBackgroundAudio(playlist: readonly AudioTrack[]): BackgroundA
       if (standbyPreloadTimerRef.current !== null) {
         window.clearTimeout(standbyPreloadTimerRef.current);
       }
+      deckA.removeEventListener('canplay', handleCanPlayA);
       deckA.removeEventListener('ended', onEndedA);
       deckB.removeEventListener('ended', onEndedB);
       deckA.removeEventListener('error', onErrorA);
       deckB.removeEventListener('error', onErrorB);
       window.removeEventListener('pointerdown', handlePassiveUnlock);
       window.removeEventListener('pointerup', handlePassiveUnlock);
+      window.removeEventListener('touchstart', handlePassiveUnlock);
       window.removeEventListener('touchend', handlePassiveUnlock);
       window.removeEventListener('click', handlePassiveUnlock);
+      window.removeEventListener('wheel', handlePassiveUnlock);
       window.removeEventListener('keydown', handleKeyDown);
       deckA.pause();
       deckB.pause();
