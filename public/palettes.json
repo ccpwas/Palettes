@@ -1,6 +1,6 @@
 {
   "gallery": "https://n4t.im",
-  "updatedAt": "2026-12-30T09:02:54Z",
+  "updatedAt": "2026-12-30T12:42:48Z",
   "palettes": [
     {
       "index": 1,
@@ -14,7 +14,23 @@
         "#424854",
         "#737170",
         "#C9DDF2"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "radial",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Earth rising above the lunar horizon with slow orbital drift, subtle atmospheric rim glow, and deep lunar shadow stability.",
+        "layers": [
+          "Far deep-space void backdrop with micro-star scintillation",
+          "Soft toned-down radial halo behind planetary limb",
+          "Primary planet body with slow rotational/orbital sway",
+          "Bottom 5-band breathing gradient (darkest-first seamless melt)",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Keep planetary motion slow and weighty with zero abrupt loop reset; let the radial limb halo breathe gently out of phase with the bottom color bands."
+      }
     },
     {
       "index": 2,
@@ -28,7 +44,23 @@
         "#6B8594",
         "#B93818",
         "#F47A24"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Warm ember-and-cobalt cosmic cloud with rising thermal glow, slow opposing dust parallax, and radiant core breathing.",
+        "layers": [
+          "Near-static background starfield with subtle scintillation",
+          "Slow differential H-alpha gas veil billowing outward",
+          "Heavier foreground cold dust cliff with opposing parallax",
+          "Ionization rim highlight shimmer & warm protostellar pulse",
+          "Bottom 5-band breathing gradient + 35mm analog grain"
+        ],
+        "physicsCue": "Separate light ionized gas from dense foreground dust: gas drifts faster and softer while dust cliffs shift with heavy, restrained parallax."
+      }
     },
     {
       "index": 3,
@@ -42,7 +74,23 @@
         "#8C4B3B",
         "#A69D95",
         "#DCD6C9"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "radial",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Isolated celestial body with toned-down radial atmospheric halo, subtle orbital drift, and breathing 5-band color strip.",
+        "layers": [
+          "Far deep-space void backdrop with micro-star scintillation",
+          "Soft toned-down radial halo behind planetary limb",
+          "Primary planet body with slow rotational/orbital sway",
+          "Bottom 5-band breathing gradient (darkest-first seamless melt)",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Keep planetary motion slow and weighty with zero abrupt loop reset; let the radial limb halo breathe gently out of phase with the bottom color bands."
+      }
     },
     {
       "index": 4,
@@ -56,7 +104,23 @@
         "#A98765",
         "#D9854C",
         "#E6D8BC"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "radial",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Jovian banded atmosphere with subtle differential storm-belt shimmer, restrained planetary rotation, and warm amber limb halo.",
+        "layers": [
+          "Far deep-space void backdrop with micro-star scintillation",
+          "Soft toned-down radial halo behind planetary limb",
+          "Primary planet body with slow rotational/orbital sway",
+          "Bottom 5-band breathing gradient (darkest-first seamless melt)",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Keep planetary motion slow and weighty with zero abrupt loop reset; let the radial limb halo breathe gently out of phase with the bottom color bands."
+      }
     },
     {
       "index": 5,
@@ -70,7 +134,23 @@
         "#136A7F",
         "#239BB5",
         "#E88D73"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "radial",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Deep cerulean ice-giant rim with high-altitude methane haze glow, crisp cyan-to-coral edge highlight, and calm orbital presence.",
+        "layers": [
+          "Far deep-space void backdrop with micro-star scintillation",
+          "Soft toned-down radial halo behind planetary limb",
+          "Primary planet body with slow rotational/orbital sway",
+          "Bottom 5-band breathing gradient (darkest-first seamless melt)",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Keep planetary motion slow and weighty with zero abrupt loop reset; let the radial limb halo breathe gently out of phase with the bottom color bands."
+      }
     },
     {
       "index": 6,
@@ -84,7 +164,23 @@
         "#5F5A58",
         "#948E8B",
         "#CBC6C2"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "radial",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Monochrome lunar surface with grazing terminator light stability, soft silver-ash halo breathing, and crisp 35mm film grain.",
+        "layers": [
+          "Far deep-space void backdrop with micro-star scintillation",
+          "Soft toned-down radial halo behind planetary limb",
+          "Primary planet body with slow rotational/orbital sway",
+          "Bottom 5-band breathing gradient (darkest-first seamless melt)",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Keep planetary motion slow and weighty with zero abrupt loop reset; let the radial limb halo breathe gently out of phase with the bottom color bands."
+      }
     },
     {
       "index": 7,
@@ -98,7 +194,23 @@
         "#E85D3F",
         "#FFB36B",
         "#FFF1D6"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Solar flare veil drifting horizontally with warm amber-crimson bloom breathing and counter-moving atmospheric haze.",
+        "layers": [
+          "Deep tonal base wash",
+          "Dual counter-drifting parallax atmospheric veils",
+          "Central corona / eclipse light ring with slow radial breathing",
+          "Bottom 5-band breathing gradient with drifting silk sheen",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Drive veil layers with opposing low-frequency harmonics (theta = 2*pi*u) so light appears to breathe organically across depth without flat scaling."
+      }
     },
     {
       "index": 8,
@@ -112,7 +224,23 @@
         "#2589C8",
         "#72D6F5",
         "#E8F7FF"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Cerulean luminous ribbon crossing deep midnight navy with smooth opposing silk parallax and cool cyan glow pulses.",
+        "layers": [
+          "Deep tonal base wash",
+          "Dual counter-drifting parallax atmospheric veils",
+          "Central corona / eclipse light ring with slow radial breathing",
+          "Bottom 5-band breathing gradient with drifting silk sheen",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Drive veil layers with opposing low-frequency harmonics (theta = 2*pi*u) so light appears to breathe organically across depth without flat scaling."
+      }
     },
     {
       "index": 9,
@@ -126,7 +254,23 @@
         "#C83E6B",
         "#FF8A4C",
         "#F9E4A0"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Magenta-amber glowing ember halo breathing slowly over obsidian plum with drifting warm atmospheric dust.",
+        "layers": [
+          "Deep tonal base wash",
+          "Dual counter-drifting parallax atmospheric veils",
+          "Central corona / eclipse light ring with slow radial breathing",
+          "Bottom 5-band breathing gradient with drifting silk sheen",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Drive veil layers with opposing low-frequency harmonics (theta = 2*pi*u) so light appears to breathe organically across depth without flat scaling."
+      }
     },
     {
       "index": 10,
@@ -140,7 +284,23 @@
         "#2D9E7A",
         "#76C893",
         "#D8F3B8"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Bioluminescent emerald-teal mist with layered slow cloud advection and gentle vertical luminance swell.",
+        "layers": [
+          "Deep tonal base wash",
+          "Dual counter-drifting parallax atmospheric veils",
+          "Central corona / eclipse light ring with slow radial breathing",
+          "Bottom 5-band breathing gradient with drifting silk sheen",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Drive veil layers with opposing low-frequency harmonics (theta = 2*pi*u) so light appears to breathe organically across depth without flat scaling."
+      }
     },
     {
       "index": 11,
@@ -154,7 +314,23 @@
         "#B9B8E8",
         "#E6C2D4",
         "#F7F2F5"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Soft lavender-blush pearl eclipse ring with tranquil radial corona expansion and delicate pearlescent shimmer.",
+        "layers": [
+          "Deep tonal base wash",
+          "Dual counter-drifting parallax atmospheric veils",
+          "Central corona / eclipse light ring with slow radial breathing",
+          "Bottom 5-band breathing gradient with drifting silk sheen",
+          "35mm analog film grain overlay (amp 30-35)"
+        ],
+        "physicsCue": "Drive veil layers with opposing low-frequency harmonics (theta = 2*pi*u) so light appears to breathe organically across depth without flat scaling."
+      }
     },
     {
       "index": 12,
@@ -168,7 +344,23 @@
         "#A62C6E",
         "#E89238",
         "#FDEAC0"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 32,
+        "summary": "Deep-space nebula cliff with multi-depth differential gas drift, UV ionization shimmer, and twinkling starfield.",
+        "layers": [
+          "Near-static background starfield with subtle scintillation",
+          "Slow differential H-alpha gas veil billowing outward",
+          "Heavier foreground cold dust cliff with opposing parallax",
+          "Ionization rim highlight shimmer & warm protostellar pulse",
+          "Bottom 5-band breathing gradient + 35mm analog grain"
+        ],
+        "physicsCue": "Separate light ionized gas from dense foreground dust: gas drifts faster and softer while dust cliffs shift with heavy, restrained parallax."
+      }
     },
     {
       "index": 13,
@@ -182,7 +374,23 @@
         "#72B43E",
         "#9E78EE",
         "#F09242"
-      ]
+      ],
+      "motion": {
+        "style": "ACID_INK_BLEED",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 34,
+        "summary": "High-contrast acid-palette fluid posterization with organic ink-bleed edges, counter-flowing liquid ribbons, and tactile stippled grain.",
+        "layers": [
+          "Deep ink-dark base canvas",
+          "Thresholded acid-color fluid bands warping along smooth periodic waves",
+          "Stippled ink-bleed contour turbulence & chromatic sheen",
+          "Bottom 5-band breathing gradient (darkest-first melt)",
+          "Coarse 35mm analog grain overlay"
+        ],
+        "physicsCue": "Use viscous fluid advection curves (sin/cos phase offsets across X/Y) rather than rigid linear scrolling or strobing."
+      }
     },
     {
       "index": 14,
@@ -196,7 +404,23 @@
         "#3FD8D0",
         "#E854A8",
         "#F5F29E"
-      ]
+      ],
+      "motion": {
+        "style": "ACID_INK_BLEED",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 34,
+        "summary": "High-contrast acid-palette fluid posterization with organic ink-bleed edges, counter-flowing liquid ribbons, and tactile stippled grain.",
+        "layers": [
+          "Deep ink-dark base canvas",
+          "Thresholded acid-color fluid bands warping along smooth periodic waves",
+          "Stippled ink-bleed contour turbulence & chromatic sheen",
+          "Bottom 5-band breathing gradient (darkest-first melt)",
+          "Coarse 35mm analog grain overlay"
+        ],
+        "physicsCue": "Use viscous fluid advection curves (sin/cos phase offsets across X/Y) rather than rigid linear scrolling or strobing."
+      }
     },
     {
       "index": 15,
@@ -210,7 +434,23 @@
         "#F04A38",
         "#F5C642",
         "#F2EDE0"
-      ]
+      ],
+      "motion": {
+        "style": "ACID_INK_BLEED",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 34,
+        "summary": "High-contrast acid-palette fluid posterization with organic ink-bleed edges, counter-flowing liquid ribbons, and tactile stippled grain.",
+        "layers": [
+          "Deep ink-dark base canvas",
+          "Thresholded acid-color fluid bands warping along smooth periodic waves",
+          "Stippled ink-bleed contour turbulence & chromatic sheen",
+          "Bottom 5-band breathing gradient (darkest-first melt)",
+          "Coarse 35mm analog grain overlay"
+        ],
+        "physicsCue": "Use viscous fluid advection curves (sin/cos phase offsets across X/Y) rather than rigid linear scrolling or strobing."
+      }
     },
     {
       "index": 16,
@@ -224,7 +464,23 @@
         "#D9F046",
         "#FF7048",
         "#D8C8F4"
-      ]
+      ],
+      "motion": {
+        "style": "ACID_INK_BLEED",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 34,
+        "summary": "High-contrast acid-palette fluid posterization with organic ink-bleed edges, counter-flowing liquid ribbons, and tactile stippled grain.",
+        "layers": [
+          "Deep ink-dark base canvas",
+          "Thresholded acid-color fluid bands warping along smooth periodic waves",
+          "Stippled ink-bleed contour turbulence & chromatic sheen",
+          "Bottom 5-band breathing gradient (darkest-first melt)",
+          "Coarse 35mm analog grain overlay"
+        ],
+        "physicsCue": "Use viscous fluid advection curves (sin/cos phase offsets across X/Y) rather than rigid linear scrolling or strobing."
+      }
     },
     {
       "index": 17,
@@ -238,7 +494,23 @@
         "#E0007A",
         "#F478B8",
         "#FAF8F4"
-      ]
+      ],
+      "motion": {
+        "style": "POP_HALFTONE",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "High-contrast editorial halftone dot-matrix poster on warm off-white paper where architectural light shifts modulate dot density and subtle shadow sweep.",
+        "layers": [
+          "Crisp off-white / cream matte paper stock base",
+          "Architectural silhouette rendered via luminance-driven halftone dot grid",
+          "Slow directional daylight / shadow sweep shifting dot weight smoothly",
+          "Bottom 5-band breathing swatch strip melting cleanly into the ink tone",
+          "Fine print paper & 35mm micro-grain"
+        ],
+        "physicsCue": "Modulate halftone luminance/dot scale with calm, steady breathing waves \u2014 never flash or flicker the dot grid."
+      }
     },
     {
       "index": 18,
@@ -252,7 +524,23 @@
         "#1440E8",
         "#7C9BF5",
         "#FAF8F4"
-      ]
+      ],
+      "motion": {
+        "style": "POP_HALFTONE",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "High-contrast editorial halftone dot-matrix poster on warm off-white paper where architectural light shifts modulate dot density and subtle shadow sweep.",
+        "layers": [
+          "Crisp off-white / cream matte paper stock base",
+          "Architectural silhouette rendered via luminance-driven halftone dot grid",
+          "Slow directional daylight / shadow sweep shifting dot weight smoothly",
+          "Bottom 5-band breathing swatch strip melting cleanly into the ink tone",
+          "Fine print paper & 35mm micro-grain"
+        ],
+        "physicsCue": "Modulate halftone luminance/dot scale with calm, steady breathing waves \u2014 never flash or flicker the dot grid."
+      }
     },
     {
       "index": 19,
@@ -266,7 +554,23 @@
         "#E6241C",
         "#F4857C",
         "#FAF8F4"
-      ]
+      ],
+      "motion": {
+        "style": "POP_HALFTONE",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "High-contrast editorial halftone dot-matrix poster on warm off-white paper where architectural light shifts modulate dot density and subtle shadow sweep.",
+        "layers": [
+          "Crisp off-white / cream matte paper stock base",
+          "Architectural silhouette rendered via luminance-driven halftone dot grid",
+          "Slow directional daylight / shadow sweep shifting dot weight smoothly",
+          "Bottom 5-band breathing swatch strip melting cleanly into the ink tone",
+          "Fine print paper & 35mm micro-grain"
+        ],
+        "physicsCue": "Modulate halftone luminance/dot scale with calm, steady breathing waves \u2014 never flash or flicker the dot grid."
+      }
     },
     {
       "index": 20,
@@ -280,7 +584,23 @@
         "#5BB800",
         "#A8E05C",
         "#FAF8F4"
-      ]
+      ],
+      "motion": {
+        "style": "POP_HALFTONE",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "High-contrast editorial halftone dot-matrix poster on warm off-white paper where architectural light shifts modulate dot density and subtle shadow sweep.",
+        "layers": [
+          "Crisp off-white / cream matte paper stock base",
+          "Architectural silhouette rendered via luminance-driven halftone dot grid",
+          "Slow directional daylight / shadow sweep shifting dot weight smoothly",
+          "Bottom 5-band breathing swatch strip melting cleanly into the ink tone",
+          "Fine print paper & 35mm micro-grain"
+        ],
+        "physicsCue": "Modulate halftone luminance/dot scale with calm, steady breathing waves \u2014 never flash or flicker the dot grid."
+      }
     },
     {
       "index": 21,
@@ -294,7 +614,23 @@
         "#B8B8B6",
         "#D3D3D3",
         "#E8E7E5"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Carrara Bianco white marble with cool silver-grey veins softly illuminating under a slow grazing gallery light sweep.",
+        "layers": [
+          "Authentic close-up marble stone slab base (stationary rock mass)",
+          "Directional soft daylight & shadow sweep gliding slowly across stone grain",
+          "Internal mineral vein glow layer pulsing steadily along natural fractures",
+          "Subtle surface specular sheen tracking the light angle",
+          "Bottom 5-band breathing swatch strip + fine 35mm film grain"
+        ],
+        "physicsCue": "Keep the stone slab physically grounded (never Ken-Burns zoom the rock); all life comes from moving light, grazing shadows, and steady luminous vein pulses."
+      }
     },
     {
       "index": 22,
@@ -308,7 +644,23 @@
         "#B5A390",
         "#CEBFAF",
         "#E3D9CD"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Roman Travertine warm limestone pores and horizontal strata catching a slow desert-sun shadow sweep and gentle mineral glow.",
+        "layers": [
+          "Authentic close-up marble stone slab base (stationary rock mass)",
+          "Directional soft daylight & shadow sweep gliding slowly across stone grain",
+          "Internal mineral vein glow layer pulsing steadily along natural fractures",
+          "Subtle surface specular sheen tracking the light angle",
+          "Bottom 5-band breathing swatch strip + fine 35mm film grain"
+        ],
+        "physicsCue": "Keep the stone slab physically grounded (never Ken-Burns zoom the rock); all life comes from moving light, grazing shadows, and steady luminous vein pulses."
+      }
     },
     {
       "index": 23,
@@ -322,7 +674,23 @@
         "#665E57",
         "#7D756D",
         "#B8B0A6"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Pietra Grey dark slate marble with crisp pale calcite veins pulsing with warm-neutral internal light under grazing shadow drift.",
+        "layers": [
+          "Authentic close-up marble stone slab base (stationary rock mass)",
+          "Directional soft daylight & shadow sweep gliding slowly across stone grain",
+          "Internal mineral vein glow layer pulsing steadily along natural fractures",
+          "Subtle surface specular sheen tracking the light angle",
+          "Bottom 5-band breathing swatch strip + fine 35mm film grain"
+        ],
+        "physicsCue": "Keep the stone slab physically grounded (never Ken-Burns zoom the rock); all life comes from moving light, grazing shadows, and steady luminous vein pulses."
+      }
     },
     {
       "index": 24,
@@ -336,7 +704,23 @@
         "#84888F",
         "#9C9FA4",
         "#C6C9CE"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Bardiglio Imperiale storm-grey marble with misty diagonal bands and steady cool-silver vein luminescence.",
+        "layers": [
+          "Authentic close-up marble stone slab base (stationary rock mass)",
+          "Directional soft daylight & shadow sweep gliding slowly across stone grain",
+          "Internal mineral vein glow layer pulsing steadily along natural fractures",
+          "Subtle surface specular sheen tracking the light angle",
+          "Bottom 5-band breathing swatch strip + fine 35mm film grain"
+        ],
+        "physicsCue": "Keep the stone slab physically grounded (never Ken-Burns zoom the rock); all life comes from moving light, grazing shadows, and steady luminous vein pulses."
+      }
     },
     {
       "index": 25,
@@ -350,7 +734,23 @@
         "#526488",
         "#798396",
         "#C2C4C6"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Blue Bahia sodalite granite with deep cobalt-azure mineral pockets glowing steadily beneath a sweeping specular light.",
+        "layers": [
+          "Authentic close-up marble stone slab base (stationary rock mass)",
+          "Directional soft daylight & shadow sweep gliding slowly across stone grain",
+          "Internal mineral vein glow layer pulsing steadily along natural fractures",
+          "Subtle surface specular sheen tracking the light angle",
+          "Bottom 5-band breathing swatch strip + fine 35mm film grain"
+        ],
+        "physicsCue": "Keep the stone slab physically grounded (never Ken-Burns zoom the rock); all life comes from moving light, grazing shadows, and steady luminous vein pulses."
+      }
     },
     {
       "index": 26,
@@ -364,7 +764,23 @@
         "#9A7B56",
         "#B8A48E",
         "#E2D6C8"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Patagonia Quartzite translucent golden-amber crystalline inclusions catching warm directional light and internal vein shimmer.",
+        "layers": [
+          "Authentic close-up marble stone slab base (stationary rock mass)",
+          "Directional soft daylight & shadow sweep gliding slowly across stone grain",
+          "Internal mineral vein glow layer pulsing steadily along natural fractures",
+          "Subtle surface specular sheen tracking the light angle",
+          "Bottom 5-band breathing swatch strip + fine 35mm film grain"
+        ],
+        "physicsCue": "Keep the stone slab physically grounded (never Ken-Burns zoom the rock); all life comes from moving light, grazing shadows, and steady luminous vein pulses."
+      }
     },
     {
       "index": 27,
@@ -378,7 +794,23 @@
         "#874E3C",
         "#A78173",
         "#C4ACA0"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Rosso Alicante terracotta-oxblood marble with bright ivory calcite fissures breathing with warm ember-like vein glow.",
+        "layers": [
+          "Authentic close-up marble stone slab base (stationary rock mass)",
+          "Directional soft daylight & shadow sweep gliding slowly across stone grain",
+          "Internal mineral vein glow layer pulsing steadily along natural fractures",
+          "Subtle surface specular sheen tracking the light angle",
+          "Bottom 5-band breathing swatch strip + fine 35mm film grain"
+        ],
+        "physicsCue": "Keep the stone slab physically grounded (never Ken-Burns zoom the rock); all life comes from moving light, grazing shadows, and steady luminous vein pulses."
+      }
     },
     {
       "index": 28,
@@ -392,7 +824,23 @@
         "#78875F",
         "#9B8754",
         "#D2CFA8"
-      ]
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Emerald Onyx translucent deep-green stone with backlit jade-and-gold bands pulsing softly as light glides across the slab.",
+        "layers": [
+          "Authentic close-up marble stone slab base (stationary rock mass)",
+          "Directional soft daylight & shadow sweep gliding slowly across stone grain",
+          "Internal mineral vein glow layer pulsing steadily along natural fractures",
+          "Subtle surface specular sheen tracking the light angle",
+          "Bottom 5-band breathing swatch strip + fine 35mm film grain"
+        ],
+        "physicsCue": "Keep the stone slab physically grounded (never Ken-Burns zoom the rock); all life comes from moving light, grazing shadows, and steady luminous vein pulses."
+      }
     }
   ]
 }
