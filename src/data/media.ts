@@ -41,6 +41,18 @@ export const VIDEO_POSTERS: readonly VideoPoster[] = [
   { id: '26-patagonia-gold', index: 26, numeral: 'no. xxvi', title: 'Patagonia Gold', src: '/videos/26_patagonia_gold.mp4' },
   { id: '27-rosso-alicante', index: 27, numeral: 'no. xxvii', title: 'Rosso Alicante', src: '/videos/27_rosso_alicante.mp4' },
   { id: '28-emerald-onyx', index: 28, numeral: 'no. xxviii', title: 'Emerald Onyx', src: '/videos/28_emerald_onyx.mp4' },
+  { id: '29-kiln-wave', index: 29, numeral: 'no. xxix', title: 'Kiln Wave', src: '/videos/29_kiln_wave.mp4' },
+  { id: '30-ochre-tide', index: 30, numeral: 'no. xxx', title: 'Ochre Tide', src: '/videos/30_ochre_tide.mp4' },
+  { id: '31-moss-drift', index: 31, numeral: 'no. xxxi', title: 'Moss Drift', src: '/videos/31_moss_drift.mp4' },
+  { id: '32-sepia-fold', index: 32, numeral: 'no. xxxii', title: 'Sepia Fold', src: '/videos/32_sepia_fold.mp4' },
+  { id: '33-reed-cobalt', index: 33, numeral: 'no. xxxiii', title: 'Reed Cobalt', src: '/videos/33_reed_cobalt.mp4' },
+  { id: '34-frost-reed', index: 34, numeral: 'no. xxxiv', title: 'Frost Reed', src: '/videos/34_frost_reed.mp4' },
+  { id: '35-rose-reed', index: 35, numeral: 'no. xxxv', title: 'Rose Reed', src: '/videos/35_rose_reed.mp4' },
+  { id: '36-jade-reed', index: 36, numeral: 'no. xxxvi', title: 'Jade Reed', src: '/videos/36_jade_reed.mp4' },
+  { id: '37-oil-spectrum', index: 37, numeral: 'no. xxxvii', title: 'Oil Spectrum', src: '/videos/37_oil_spectrum.mp4' },
+  { id: '38-cobalt-smear', index: 38, numeral: 'no. xxxviii', title: 'Cobalt Smear', src: '/videos/38_cobalt_smear.mp4' },
+  { id: '39-solar-ribbon', index: 39, numeral: 'no. xxxix', title: 'Solar Ribbon', src: '/videos/39_solar_ribbon.mp4' },
+  { id: '40-acid-slip', index: 40, numeral: 'no. xl', title: 'Acid Slip', src: '/videos/40_acid_slip.mp4' },
 ] as const;
 
 export const AUDIO_PLAYLIST: readonly AudioTrack[] = [
