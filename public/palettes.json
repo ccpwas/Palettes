@@ -1,6 +1,6 @@
 {
   "gallery": "https://n4t.im",
-  "updatedAt": "2026-12-30T05:50:06Z",
+  "updatedAt": "2026-12-30T09:02:54Z",
   "palettes": [
     {
       "index": 1,
@@ -280,6 +280,118 @@
         "#5BB800",
         "#A8E05C",
         "#FAF8F4"
+      ]
+    },
+    {
+      "index": 21,
+      "numeral": "no. xxi",
+      "id": "21-carrara-veil",
+      "title": "Carrara Veil",
+      "src": "/videos/21_carrara_veil.mp4",
+      "colors": [
+        "#5E5E5C",
+        "#8F8F8D",
+        "#B8B8B6",
+        "#D3D3D3",
+        "#E8E7E5"
+      ]
+    },
+    {
+      "index": 22,
+      "numeral": "no. xxii",
+      "id": "22-travertine-sand",
+      "title": "Travertine Sand",
+      "src": "/videos/22_travertine_sand.mp4",
+      "colors": [
+        "#5F5041",
+        "#8F7C68",
+        "#B5A390",
+        "#CEBFAF",
+        "#E3D9CD"
+      ]
+    },
+    {
+      "index": 23,
+      "numeral": "no. xxiii",
+      "id": "23-pietra-slate",
+      "title": "Pietra Slate",
+      "src": "/videos/23_pietra_slate.mp4",
+      "colors": [
+        "#35302B",
+        "#544D46",
+        "#665E57",
+        "#7D756D",
+        "#B8B0A6"
+      ]
+    },
+    {
+      "index": 24,
+      "numeral": "no. xxiv",
+      "id": "24-bardiglio-mist",
+      "title": "Bardiglio Mist",
+      "src": "/videos/24_bardiglio_mist.mp4",
+      "colors": [
+        "#454B53",
+        "#6C727A",
+        "#84888F",
+        "#9C9FA4",
+        "#C6C9CE"
+      ]
+    },
+    {
+      "index": 25,
+      "numeral": "no. xxv",
+      "id": "25-blue-bahia",
+      "title": "Blue Bahia",
+      "src": "/videos/25_blue_bahia.mp4",
+      "colors": [
+        "#182850",
+        "#324773",
+        "#526488",
+        "#798396",
+        "#C2C4C6"
+      ]
+    },
+    {
+      "index": 26,
+      "numeral": "no. xxvi",
+      "id": "26-patagonia-gold",
+      "title": "Patagonia Gold",
+      "src": "/videos/26_patagonia_gold.mp4",
+      "colors": [
+        "#3D3023",
+        "#6E5338",
+        "#9A7B56",
+        "#B8A48E",
+        "#E2D6C8"
+      ]
+    },
+    {
+      "index": 27,
+      "numeral": "no. xxvii",
+      "id": "27-rosso-alicante",
+      "title": "Rosso Alicante",
+      "src": "/videos/27_rosso_alicante.mp4",
+      "colors": [
+        "#42160D",
+        "#642719",
+        "#874E3C",
+        "#A78173",
+        "#C4ACA0"
+      ]
+    },
+    {
+      "index": 28,
+      "numeral": "no. xxviii",
+      "id": "28-emerald-onyx",
+      "title": "Emerald Onyx",
+      "src": "/videos/28_emerald_onyx.mp4",
+      "colors": [
+        "#2F4628",
+        "#526F45",
+        "#78875F",
+        "#9B8754",
+        "#D2CFA8"
       ]
     }
   ]
