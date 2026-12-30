@@ -33,6 +33,14 @@ export const VIDEO_POSTERS: readonly VideoPoster[] = [
   { id: '18-door-wedge', index: 18, numeral: 'no. xviii', title: 'Door Wedge', src: '/videos/18_door_wedge.mp4' },
   { id: '19-arch-beam', index: 19, numeral: 'no. xix', title: 'Arch Beam', src: '/videos/19_arch_beam.mp4' },
   { id: '20-solar-arc', index: 20, numeral: 'no. xx', title: 'Solar Arc', src: '/videos/20_solar_arc.mp4' },
+  { id: '21-carrara-veil', index: 21, numeral: 'no. xxi', title: 'Carrara Veil', src: '/videos/21_carrara_veil.mp4' },
+  { id: '22-travertine-sand', index: 22, numeral: 'no. xxii', title: 'Travertine Sand', src: '/videos/22_travertine_sand.mp4' },
+  { id: '23-pietra-slate', index: 23, numeral: 'no. xxiii', title: 'Pietra Slate', src: '/videos/23_pietra_slate.mp4' },
+  { id: '24-bardiglio-mist', index: 24, numeral: 'no. xxiv', title: 'Bardiglio Mist', src: '/videos/24_bardiglio_mist.mp4' },
+  { id: '25-blue-bahia', index: 25, numeral: 'no. xxv', title: 'Blue Bahia', src: '/videos/25_blue_bahia.mp4' },
+  { id: '26-patagonia-gold', index: 26, numeral: 'no. xxvi', title: 'Patagonia Gold', src: '/videos/26_patagonia_gold.mp4' },
+  { id: '27-rosso-alicante', index: 27, numeral: 'no. xxvii', title: 'Rosso Alicante', src: '/videos/27_rosso_alicante.mp4' },
+  { id: '28-emerald-onyx', index: 28, numeral: 'no. xxviii', title: 'Emerald Onyx', src: '/videos/28_emerald_onyx.mp4' },
 ] as const;
 
 export const AUDIO_PLAYLIST: readonly AudioTrack[] = [
