@@ -1,6 +1,6 @@
 {
   "gallery": "https://n4t.im",
-  "updatedAt": "2026-12-30T12:42:48Z",
+  "updatedAt": "2026-12-30T12:47:25Z",
   "palettes": [
     {
       "index": 1,
@@ -840,6 +840,366 @@
           "Bottom 5-band breathing swatch strip + fine 35mm film grain"
         ],
         "physicsCue": "Keep the stone slab physically grounded (never Ken-Burns zoom the rock); all life comes from moving light, grazing shadows, and steady luminous vein pulses."
+      }
+    },
+    {
+      "index": 29,
+      "numeral": "no. xxix",
+      "id": "29-kiln-wave",
+      "title": "Kiln Wave",
+      "src": "/videos/29_kiln_wave.mp4",
+      "colors": [
+        "#4A110C",
+        "#822219",
+        "#B83324",
+        "#DE8676",
+        "#F5EFE2"
+      ],
+      "motion": {
+        "style": "RISO_HALFTONE",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 18,
+        "summary": "Brick-red risograph halftone dots ripple in sweeping interference wave ribbons across warm cream cotton paper.",
+        "layers": [
+          "Warm cream cotton paper base (#F5EFE2)",
+          "Staggered halftone dot grid driven by dual sine/cosine interference waves in kiln-red ink (#B83324)",
+          "Bottom 5-band breathing gradient",
+          "Fine cotton paper fiber grain (amp 18)"
+        ],
+        "physicsCue": "Dual opposing harmonic wave trains modulate dot radius continuously via square-root ink area mapping with a top title guard; seamless 2\u03c0 periodic loop, zero flat Ken Burns."
+      }
+    },
+    {
+      "index": 30,
+      "numeral": "no. xxx",
+      "id": "30-ochre-tide",
+      "title": "Ochre Tide",
+      "src": "/videos/30_ochre_tide.mp4",
+      "colors": [
+        "#4E260A",
+        "#8A4816",
+        "#C86E28",
+        "#E8B27A",
+        "#F5EFE2"
+      ],
+      "motion": {
+        "style": "RISO_HALFTONE",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 18,
+        "summary": "Ochre risograph dots roll across cream cotton paper as a diagonal solar swell with breathing crest compression.",
+        "layers": [
+          "Warm cream cotton paper base (#F5EFE2)",
+          "Staggered halftone dot matrix in ochre ink (#C86E28) sculpted by a diagonal traveling swell",
+          "Bottom 5-band breathing gradient",
+          "Fine cotton paper fiber grain (amp 18)"
+        ],
+        "physicsCue": "Phase-modulated diagonal swell (pow 1.35 crest sharpening) drives variable dot radii smoothly across the grid over one exact 2\u03c0 cycle."
+      }
+    },
+    {
+      "index": 31,
+      "numeral": "no. xxxi",
+      "id": "31-moss-drift",
+      "title": "Moss Drift",
+      "src": "/videos/31_moss_drift.mp4",
+      "colors": [
+        "#1E2813",
+        "#334322",
+        "#485C32",
+        "#9DB086",
+        "#F5EFE2"
+      ],
+      "motion": {
+        "style": "RISO_HALFTONE",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 18,
+        "summary": "Olive-moss risograph halftone dots expand as organic breathing contour rings from a gently drifting focal center.",
+        "layers": [
+          "Warm cream cotton paper base (#F5EFE2)",
+          "Staggered halftone dot matrix in moss-olive ink (#485C32) forming radial contour rings with azimuthal warping",
+          "Bottom 5-band breathing gradient",
+          "Fine cotton paper fiber grain (amp 18)"
+        ],
+        "physicsCue": "Concentric radial wave propagation with a drifting orbital origin and 3-lobe angular harmonic perturbation creates organic ripple rings over a seamless 2\u03c0 loop."
+      }
+    },
+    {
+      "index": 32,
+      "numeral": "no. xxxii",
+      "id": "32-sepia-fold",
+      "title": "Sepia Fold",
+      "src": "/videos/32_sepia_fold.mp4",
+      "colors": [
+        "#21130D",
+        "#362017",
+        "#4A2E22",
+        "#A88E80",
+        "#F5EFE2"
+      ],
+      "motion": {
+        "style": "RISO_HALFTONE",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 18,
+        "summary": "Deep sepia halftone dots undulate like folded silk light caustics across warm cotton rag paper.",
+        "layers": [
+          "Warm cream cotton paper base (#F5EFE2)",
+          "Staggered halftone dot matrix in deep sepia ink (#4A2E22) modulated by Gaussian caustic folds",
+          "Bottom 5-band breathing gradient",
+          "Fine cotton paper fiber grain (amp 18)"
+        ],
+        "physicsCue": "Phase-folded sine caustic bands with Gaussian crest falloff breathe vertically and laterally across the dot grid over one exact 2\u03c0 cycle."
+      }
+    },
+    {
+      "index": 33,
+      "numeral": "no. xxxiii",
+      "id": "33-reed-cobalt",
+      "title": "Reed Cobalt",
+      "src": "/videos/33_reed_cobalt.mp4",
+      "colors": [
+        "#04050B",
+        "#16236B",
+        "#3B58F0",
+        "#9D7CF8",
+        "#EEF2FF"
+      ],
+      "motion": {
+        "style": "FLUTED_PRISM_GLASS",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 16,
+        "summary": "Cobalt and violet liquid light ribbons refract through 8 vertical fluted prism glass slats over obsidian darkness.",
+        "layers": [
+          "Deep obsidian backdrop with flowing dual-lobe cobalt-to-violet light wave",
+          "8 vertical cylindrical-lens glass flutes with alternating bar-to-bar refraction offset",
+          "True RGB chromatic dispersion split with alternating glossy and satin-frosted flute bloom",
+          "Razor-thin specular glass divider seams catching traveling highlights",
+          "Top crown wash and soft bottom melt into 5-band breathing gradient",
+          "Fine darkroom film grain (amp 16)"
+        ],
+        "physicsCue": "Per-flute cylindrical lensing bends the underlying periodic wave ribbon; traveling frosted diffusion modulates RGB dispersion width and seam glints seamlessly over 2\u03c0."
+      }
+    },
+    {
+      "index": 34,
+      "numeral": "no. xxxiv",
+      "id": "34-frost-reed",
+      "title": "Frost Reed",
+      "src": "/videos/34_frost_reed.mp4",
+      "colors": [
+        "#03060C",
+        "#0E2C52",
+        "#2FA4D8",
+        "#A6DDF5",
+        "#F2F7FB"
+      ],
+      "motion": {
+        "style": "FLUTED_PRISM_GLASS",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 16,
+        "summary": "Glacial cyan light crests step and shimmer through 8 vertical frosted-and-clear prism glass reeds.",
+        "layers": [
+          "Deep polar-night backdrop with flowing cyan-to-ice-white wave ribbons",
+          "8 vertical cylindrical-lens glass flutes with stepped refraction displacement",
+          "True RGB chromatic dispersion split with traveling satin-frosted diffusion",
+          "Razor-thin specular glass divider seams catching cold vertical glints",
+          "Top crown wash and soft bottom melt into 5-band breathing gradient",
+          "Fine darkroom film grain (amp 16)"
+        ],
+        "physicsCue": "Cylindrical glass refraction displaces dual harmonic light waves differently per reed; periodic frost oscillation drives prismatic edge fringing and specular seam drift."
+      }
+    },
+    {
+      "index": 35,
+      "numeral": "no. xxxv",
+      "id": "35-rose-reed",
+      "title": "Rose Reed",
+      "src": "/videos/35_rose_reed.mp4",
+      "colors": [
+        "#080408",
+        "#591638",
+        "#C83862",
+        "#F0A268",
+        "#FFF0E2"
+      ],
+      "motion": {
+        "style": "FLUTED_PRISM_GLASS",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 16,
+        "summary": "Warm rose-magenta and champagne glass caustics ripple behind 8 vertical fluted prism bars.",
+        "layers": [
+          "Deep plum-black backdrop with flowing rose-to-champagne liquid light wave",
+          "8 vertical cylindrical-lens glass flutes with alternating bar-to-bar lensing",
+          "True RGB chromatic dispersion split with satin-frosted bloom modulation",
+          "Razor-thin specular glass divider seams catching warm edge highlights",
+          "Top crown wash and soft bottom melt into 5-band breathing gradient",
+          "Fine darkroom film grain (amp 16)"
+        ],
+        "physicsCue": "Independent slat refraction splits the phase-shifted harmonic wave ribbon across vertical boundaries with periodic chromatic dispersion and seam shimmer."
+      }
+    },
+    {
+      "index": 36,
+      "numeral": "no. xxxvi",
+      "id": "36-jade-reed",
+      "title": "Jade Reed",
+      "src": "/videos/36_jade_reed.mp4",
+      "colors": [
+        "#030908",
+        "#0D4036",
+        "#2BA884",
+        "#B8D6A4",
+        "#F4F5E6"
+      ],
+      "motion": {
+        "style": "FLUTED_PRISM_GLASS",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 16,
+        "summary": "Emerald-jade light waves drift and scatter through 8 alternating glossy and satin-frosted glass flutes.",
+        "layers": [
+          "Deep forest-black backdrop with flowing jade-to-ivory liquid light wave",
+          "8 vertical cylindrical-lens glass flutes with stepped bar-to-bar refraction",
+          "True RGB chromatic dispersion split with alternating glossy/frosted bloom",
+          "Razor-thin specular glass divider seams catching traveling light",
+          "Top crown wash and soft bottom melt into 5-band breathing gradient",
+          "Fine darkroom film grain (amp 16)"
+        ],
+        "physicsCue": "Cylindrical optical displacement fractures the flowing jade light ribbons per flute; sinusoidal frost phase sweeps prismatic dispersion across the 2\u03c0 loop."
+      }
+    },
+    {
+      "index": 37,
+      "numeral": "no. xxxvii",
+      "id": "37-oil-spectrum",
+      "title": "Oil Spectrum",
+      "src": "/videos/37_oil_spectrum.mp4",
+      "colors": [
+        "#050508",
+        "#2B3CF5",
+        "#2EE6A8",
+        "#FFE042",
+        "#FF4FA3"
+      ],
+      "motion": {
+        "style": "CHROMATIC_STREAK",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Iridescent oil-slick ribbons of cobalt, mint, gold, and magenta flex and spray across pitch-black darkness.",
+        "layers": [
+          "Pitch-black obsidian void (#050508)",
+          "Dual curved iridescent thin-film ribbon folds with glossy spine highlights",
+          "Coarse sprayed chromatic dispersion jitter across ribbon edges",
+          "Top crown wash and soft bottom melt into 5-band breathing gradient",
+          "Coarse sprayed film grain (amp 30)"
+        ],
+        "physicsCue": "Paired sinusoidal ribbon paths drift in opposing harmonics while thin-film spectral phase cycles seamlessly across ribbon width over 2\u03c0."
+      }
+    },
+    {
+      "index": 38,
+      "numeral": "no. xxxviii",
+      "id": "38-cobalt-smear",
+      "title": "Cobalt Smear",
+      "src": "/videos/38_cobalt_smear.mp4",
+      "colors": [
+        "#040610",
+        "#122AE0",
+        "#2EE4F0",
+        "#E82E9E",
+        "#F0F6FF"
+      ],
+      "motion": {
+        "style": "CHROMATIC_STREAK",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Electric cobalt, cyan, and magenta light ribbons smear smoothly over dark midnight space with sprayed grain.",
+        "layers": [
+          "Midnight-black negative space (#040610)",
+          "Dual curved electric-cobalt iridescent ribbon folds with luminous white-blue spine",
+          "Coarse sprayed chromatic dispersion jitter along ribbon edges",
+          "Top crown wash and soft bottom melt into 5-band breathing gradient",
+          "Coarse sprayed film grain (amp 30)"
+        ],
+        "physicsCue": "Phase-offset ribbon curves sway organically with thin-film hue cycling and granular optical spray scattering over one exact 2\u03c0 loop."
+      }
+    },
+    {
+      "index": 39,
+      "numeral": "no. xxxix",
+      "id": "39-solar-ribbon",
+      "title": "Solar Ribbon",
+      "src": "/videos/39_solar_ribbon.mp4",
+      "colors": [
+        "#08040C",
+        "#581CE0",
+        "#FF4B2B",
+        "#FFB62E",
+        "#FFF2C2"
+      ],
+      "motion": {
+        "style": "CHROMATIC_STREAK",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Molten solar-amber, vermilion, and ultraviolet ribbons glide with coarse sprayed grain against dark void.",
+        "layers": [
+          "Deep violet-black void (#08040C)",
+          "Dual curved solar-to-ultraviolet thin-film ribbon folds with warm cream spine glow",
+          "Coarse sprayed chromatic dispersion jitter along ribbon edges",
+          "Top crown wash and soft bottom melt into 5-band breathing gradient",
+          "Coarse sprayed film grain (amp 30)"
+        ],
+        "physicsCue": "Opposing periodic ribbon harmonics bend dual plasma-like arcs while spectral phase glides smoothly across ribbon width over 2\u03c0."
+      }
+    },
+    {
+      "index": 40,
+      "numeral": "no. xl",
+      "id": "40-acid-slip",
+      "title": "Acid Slip",
+      "src": "/videos/40_acid_slip.mp4",
+      "colors": [
+        "#050809",
+        "#0E9E8E",
+        "#8CF528",
+        "#FF4298",
+        "#F2FFCC"
+      ],
+      "motion": {
+        "style": "CHROMATIC_STREAK",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 30,
+        "summary": "Acid-lime, teal, and hot-pink thin-film streaks undulate across pitch-black space with coarse sprayed texture.",
+        "layers": [
+          "Pitch-black void (#050809)",
+          "Dual curved acid-spectrum ribbon folds with pale lime-white spine highlight",
+          "Coarse sprayed chromatic dispersion jitter along ribbon edges",
+          "Top crown wash and soft bottom melt into 5-band breathing gradient",
+          "Coarse sprayed film grain (amp 30)"
+        ],
+        "physicsCue": "Phase-shifted dual ribbon waves oscillate harmonically with continuous thin-film spectral cycling and coarse sprayed dispersion over 2\u03c0."
       }
     }
   ]
