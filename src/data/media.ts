@@ -53,6 +53,10 @@ export const VIDEO_POSTERS: readonly VideoPoster[] = [
   { id: '38-cobalt-smear', index: 38, numeral: 'no. xxxviii', title: 'Cobalt Smear', src: '/videos/38_cobalt_smear.mp4' },
   { id: '39-solar-ribbon', index: 39, numeral: 'no. xxxix', title: 'Solar Ribbon', src: '/videos/39_solar_ribbon.mp4' },
   { id: '40-acid-slip', index: 40, numeral: 'no. xl', title: 'Acid Slip', src: '/videos/40_acid_slip.mp4' },
+  { id: '41-strontium-bloom', index: 41, numeral: 'no. xli', title: 'Strontium Bloom', src: '/videos/41_strontium_bloom.mp4' },
+  { id: '42-sodium-gold', index: 42, numeral: 'no. xlii', title: 'Sodium Gold', src: '/videos/42_sodium_gold.mp4' },
+  { id: '43-copper-veil', index: 43, numeral: 'no. xliii', title: 'Copper Veil', src: '/videos/43_copper_veil.mp4' },
+  { id: '44-barium-ash', index: 44, numeral: 'no. xliv', title: 'Barium Ash', src: '/videos/44_barium_ash.mp4' },
 ] as const;
 
 export const AUDIO_PLAYLIST: readonly AudioTrack[] = [
