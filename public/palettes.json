@@ -1,6 +1,6 @@
 {
   "gallery": "https://n4t.im",
-  "updatedAt": "2027-01-01T01:01:09Z",
+  "updatedAt": "2027-01-01T04:23:10Z",
   "palettes": [
     {
       "index": 1,
@@ -1200,6 +1200,123 @@
           "Coarse sprayed film grain (amp 30)"
         ],
         "physicsCue": "Phase-shifted dual ribbon waves oscillate harmonically with continuous thin-film spectral cycling and coarse sprayed dispersion over 2\u03c0."
+      }
+    },
+    {
+      "index": 41,
+      "numeral": "no. xli",
+      "id": "41-dark-fantasy",
+      "title": "Dark Fantasy",
+      "src": "/videos/41_dark_fantasy.mp4",
+      "colors": [
+        "#503A33",
+        "#E00332",
+        "#627BA0",
+        "#C27B56",
+        "#D79038"
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 28,
+        "summary": "A wide sweeping ribbon built from MBDTF's crimson, cerulean, peach, and gold palette rendered with chunky color-lookup-scattered grain cells.",
+        "layers": [
+          "Near-black obsidian void (#090507)",
+          "Wide sweeping curved Ribbon band (big wave + faster harmonic) shifting horizontally over 10s",
+          "Chunky square color-lookup Grain scatter cells shifting each cell's palette index (zero grey overlay)",
+          "Top crown wash and soft bottom melt into 5-band breathing gradient"
+        ],
+        "physicsCue": "Dual harmonic ribbon wave glides continuously while per-cell stochastic lookup scatter shifts palette position smoothly across a seamless 2\u03c0 loop."
+      }
+    },
+    {
+      "index": 42,
+      "numeral": "no. xlii",
+      "id": "42-dark-side",
+      "title": "Dark Side",
+      "src": "/videos/42_dark_side.mp4",
+      "colors": [
+        "#1E2F3C",
+        "#E94A21",
+        "#6C8D8B",
+        "#11ABDD",
+        "#E9D10F"
+      ],
+      "motion": {
+        "style": "FLUTED_PRISM_GLASS",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 16,
+        "summary": "Oily blurred prism cover floating over a wide subtle rainbow ribbon, refracted through 9 vertical ribbed glass flutes with sequential optical pulse physics.",
+        "layers": [
+          "Subtle wide sweeping rainbow Ribbon gliding across obsidian void (#01040D)",
+          "Gaussian-blurred Dark Side of the Moon prism cover screen-blended cleanly over the ribbon",
+          "Sequential optical light pulse: white beam -> internal prism glow -> rainbow dispersion fan",
+          "9 vertical ribbed glass flutes with squeezed refraction, left-edge specular highlight, and right-edge shadow",
+          "Bottom 5-band breathing gradient and fine 35mm grain (amp 16)"
+        ],
+        "physicsCue": "Three-phase optical causality (beam entry, internal glass glow, outward dispersion wave) repeats smoothly twice per 10s behind 9 vertical cylindrical glass ribs."
+      }
+    },
+    {
+      "index": 43,
+      "numeral": "no. xliii",
+      "id": "43-in-rainbows",
+      "title": "In Rainbows",
+      "src": "/videos/43_in_rainbows.mp4",
+      "colors": [
+        "#292637",
+        "#801815",
+        "#1781A4",
+        "#E08A38",
+        "#E9AC7A"
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 18,
+        "summary": "Molten radial liquid-metal loops fuse directly through the locked rotated In Rainbows wax slide with zero parallax.",
+        "layers": [
+          "Off-center Radial Liquid metal domain-warp field repeating the 5 colors into closed molten pools",
+          "Locked rotated In Rainbows wax/splatter slide (zero camera parallax)",
+          "Soft-light & screen fusion pulsing molten amber, cyan, and crimson highlights across splatters",
+          "Top crown wash, soft bottom melt into 5-band breathing gradient, and 35mm film grain (amp 18)"
+        ],
+        "physicsCue": "Two counter-orbiting 4-layer fBM noise layers deform the liquid-metal field smoothly over an exact 2\u03c0 loop while keeping the underlying wax slide rock-steady."
+      }
+    },
+    {
+      "index": 44,
+      "numeral": "no. xliv",
+      "id": "44-unknown-pleasures",
+      "title": "Unknown Pleasures",
+      "src": "/videos/44_unknown_pleasures.mp4",
+      "colors": [
+        "#050507",
+        "#1F1F24",
+        "#54545C",
+        "#A8A8B0",
+        "#F5F5F2"
+      ],
+      "motion": {
+        "style": "CLEAN_GRAIN",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 18,
+        "summary": "1:1 80-line hidden-line-removed stacked pulsar waveform modeled on CP 1919 (PSR B1919+21, period 1.3373 s) rippling across matte obsidian.",
+        "layers": [
+          "Matte obsidian darkroom void (#050507)",
+          "80 consecutive hidden-line-removed stacked radio-pulse ridge lines filled with obsidian occlusion",
+          "Crisp white-silver CP 1919 waveform strokes rippling seamlessly via periodic pulsar harmonics",
+          "Bottom 5-band breathing gradient and fine matte paper grain (amp 18)"
+        ],
+        "physicsCue": "Multi-peak radio-emission envelope modeled on Harold D. Craft Jr.'s 1970 Arecibo CP 1919 plot (1.3373 s period) oscillates seamlessly across 80 stacked ridges over a 10s loop."
       }
     }
   ]
