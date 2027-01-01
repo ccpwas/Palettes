@@ -53,6 +53,10 @@ export const VIDEO_POSTERS: readonly VideoPoster[] = [
   { id: '38-cobalt-smear', index: 38, numeral: 'no. xxxviii', title: 'Cobalt Smear', src: '/videos/38_cobalt_smear.mp4' },
   { id: '39-solar-ribbon', index: 39, numeral: 'no. xxxix', title: 'Solar Ribbon', src: '/videos/39_solar_ribbon.mp4' },
   { id: '40-acid-slip', index: 40, numeral: 'no. xl', title: 'Acid Slip', src: '/videos/40_acid_slip.mp4' },
+  { id: '41-dark-fantasy', index: 41, numeral: 'no. xli', title: 'Dark Fantasy', src: '/videos/41_dark_fantasy.mp4' },
+  { id: '42-dark-side', index: 42, numeral: 'no. xlii', title: 'Dark Side', src: '/videos/42_dark_side.mp4' },
+  { id: '43-in-rainbows', index: 43, numeral: 'no. xliii', title: 'In Rainbows', src: '/videos/43_in_rainbows.mp4' },
+  { id: '44-unknown-pleasures', index: 44, numeral: 'no. xliv', title: 'Unknown Pleasures', src: '/videos/44_unknown_pleasures.mp4' },
 ] as const;
 
 export const AUDIO_PLAYLIST: readonly AudioTrack[] = [
