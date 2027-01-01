@@ -1,6 +1,6 @@
 {
   "gallery": "https://n4t.im",
-  "updatedAt": "2026-12-30T12:47:25Z",
+  "updatedAt": "2027-01-01T00:59:27Z",
   "palettes": [
     {
       "index": 1,
@@ -1200,6 +1200,130 @@
           "Coarse sprayed film grain (amp 30)"
         ],
         "physicsCue": "Phase-shifted dual ribbon waves oscillate harmonically with continuous thin-film spectral cycling and coarse sprayed dispersion over 2\u03c0."
+      }
+    },
+    {
+      "index": 41,
+      "numeral": "no. xli",
+      "id": "41-strontium-bloom",
+      "title": "Strontium Bloom",
+      "src": "/videos/41_strontium_bloom.mp4",
+      "colors": [
+        "#0C0305",
+        "#4A0A14",
+        "#A8182C",
+        "#F04A46",
+        "#FFDCD4"
+      ],
+      "motion": {
+        "style": "FLUTED_PRISM_GLASS",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 24,
+        "summary": "Double-ring crimson strontium peony bursts (606\u2013682 nm) viewed through 8 vertical fluted prism glass slats with RGB chromatic dispersion.",
+        "layers": [
+          "Deep crimson-black night sky with wind-sheared backlit smoke haze",
+          "Distant out-of-focus f/1.4 bokeh aperture rings",
+          "Staggered concentric double-ring peony star trails with long-exposure shutter drag",
+          "8 vertical cylindrical-lens glass flutes with alternating glossy/satin-frosted RGB dispersion and specular divider seams",
+          "Drifting foreground warm embers",
+          "Bottom 5-band breathing gradient and 35mm analog film grain (amp 24)"
+        ],
+        "physicsCue": "Concentric inner/outer spherical peony rings pre-integrated under quadratic-style air drag and gravity droop, refracted per flute across a seamless 10s periodic loop."
+      }
+    },
+    {
+      "index": 42,
+      "numeral": "no. xlii",
+      "id": "42-sodium-gold",
+      "title": "Sodium Gold",
+      "src": "/videos/42_sodium_gold.mp4",
+      "colors": [
+        "#0B0703",
+        "#4F2C08",
+        "#B86E14",
+        "#F5B841",
+        "#FFF2CC"
+      ],
+      "motion": {
+        "style": "FLUTED_PRISM_GLASS",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 24,
+        "summary": "Heavy weeping sodium-gold Kamuro willow curtains (589 nm) falling through 8 vertical fluted prism glass slats with glowing RGB caustics.",
+        "layers": [
+          "Deep amber-black night sky with warm backlit smoke haze",
+          "Distant out-of-focus f/1.4 bokeh aperture rings",
+          "High-altitude Kamuro willow bursts drooping into long vertical golden rain tendrils",
+          "8 vertical cylindrical-lens glass flutes with alternating glossy/satin-frosted RGB dispersion and specular divider seams",
+          "Drifting foreground golden ash embers",
+          "Bottom 5-band breathing gradient and 35mm analog film grain (amp 24)"
+        ],
+        "physicsCue": "High-altitude horizontal fan with heavy gravity droop and strong aerodynamic drag produces weeping golden willow curtains refracted bar-to-bar over a seamless 10s loop."
+      }
+    },
+    {
+      "index": 43,
+      "numeral": "no. xliii",
+      "id": "43-copper-veil",
+      "title": "Copper Veil",
+      "src": "/videos/43_copper_veil.mp4",
+      "colors": [
+        "#04070F",
+        "#0E285E",
+        "#1F62B8",
+        "#58B8F0",
+        "#E4F4FF"
+      ],
+      "motion": {
+        "style": "FLUTED_PRISM_GLASS",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 24,
+        "summary": "Diagonal cobalt copper-chloride comet barrages (430\u2013530 nm) sweeping across 8 vertical fluted prism glass slats.",
+        "layers": [
+          "Midnight-blue night sky with soft backlit smoke haze",
+          "Distant out-of-focus f/1.4 bokeh aperture rings",
+          "Alternating lower-left and lower-right Roman-candle comet fans with sleek shutter-drag arcs",
+          "8 vertical cylindrical-lens glass flutes with alternating glossy/satin-frosted RGB dispersion and specular divider seams",
+          "Drifting foreground cool sparks",
+          "Bottom 5-band breathing gradient and 35mm analog film grain (amp 24)"
+        ],
+        "physicsCue": "Opposing angled ballistic comet streams with reduced drag sweep diagonally across vertical cylindrical glass flutes, creating stepped prism refraction over a seamless 10s loop."
+      }
+    },
+    {
+      "index": 44,
+      "numeral": "no. xliv",
+      "id": "44-barium-ash",
+      "title": "Barium Ash",
+      "src": "/videos/44_barium_ash.mp4",
+      "colors": [
+        "#040A07",
+        "#14422D",
+        "#2E9664",
+        "#82D8A6",
+        "#EAF8EE"
+      ],
+      "motion": {
+        "style": "FLUTED_PRISM_GLASS",
+        "featherMode": "fullbleed",
+        "loopSeconds": 10,
+        "fps": 30,
+        "grainAmp": 24,
+        "summary": "Rising emerald barium thermal fountains (511\u2013533 nm) splitting in crosswind behind 8 vertical fluted prism glass slats.",
+        "layers": [
+          "Deep forest-black night sky with airy backlit emerald mist",
+          "Distant out-of-focus f/1.4 bokeh aperture rings",
+          "Buoyant upward thermal star plumes with mid-flight crosswind crossette splits",
+          "8 vertical cylindrical-lens glass flutes with alternating glossy/satin-frosted RGB dispersion and specular divider seams",
+          "Drifting foreground pale emerald ash flecks",
+          "Bottom 5-band breathing gradient and 35mm analog film grain (amp 24)"
+        ],
+        "physicsCue": "Negative effective gravity thermal ascent carries emerald plumes upward before mid-flight aerodynamic crosswind forks each trail into paired crossette branches behind fluted glass."
       }
     }
   ]
